@@ -1,18 +1,22 @@
-## Getting Started
+## Funcionamiento de la Maquina Expendedora
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+# Monedas
 
-## Folder Structure
+La Maquina Expendedora solo recibe monedas de: 5, 10, 25, 50, 100 (1 Dolar).
 
-The workspace contains two folders by default, where:
+En caso de recibir una moneda aparte, se la rechazara y no formara parte de su saldo final ingresado.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+Al acabar de ingresar las monedas debera colocar 0 para continuar. Si se pasa del monto (100), la maquina procedera automaticamente
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+# Compra
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+Una vez ingresado la cantidad, se le mostrara su saldo y el menu de las 5 opciones con sus precios.
+1. Chicle (10$)
+2. Pan (25$)
+3. Gaseosa (60$)
+4. Papas (80$)
+5. Salchipapa (100$ o 1D$)
 
-## Dependency Management
+Debera seleccionar su producto, en caso de no ser unas de las opciones, se le devolvera su dinero.
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Al seleccionar una opcion, se le dara el producto y el vuelto que merece. 
